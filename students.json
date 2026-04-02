@@ -1,0 +1,20 @@
+[
+    {
+    "name": "reddy",
+    "age": 12,
+    "gender": "male",
+    "Father_name": "vaemka",
+    "Mother_name": "nagba",
+    "Student_ID": "NARN4521",
+    "Address": "eluru"
+    },
+    {
+        "name": "raghu",
+        "age": 23,
+        "gender": "male",
+        "Father_name": "vajkjhsj",
+        "Mother_name": "nmdajd",
+        "Student_ID": "NARN4531",
+        "Address": "kadjd"
+    }
+    ]
